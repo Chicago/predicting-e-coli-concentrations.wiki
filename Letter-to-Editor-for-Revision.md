@@ -1,6 +1,6 @@
 Thank you for the consideration of this manuscript and providing feedback from the reviewers. We have reviewed all of the comments and incorporated their suggestions and feedback to various degrees. Below are some additional comments alongside these revisions to provide context on some of our edits.
 
-First, while revisiting aspects of the paper, we discovered a minor coding error in our data. Fixing this issue did change some of our model results, but usually by a few percentage points and did not significantly impact the interpretation of the results.
+First, while revising aspects of the paper, we discovered a minor coding error in our data. Fixing this issue did change some of our model results, but usually by a few percentage points and did not significantly impact the interpretation of the results.
 
 Reviewer 1 has asked to see alternative formulations of other models we tried. This is also related to another question on research about other factors that impact growth of pathogens. We have added a new section 2.5; substantially revised section 3.1; and included a new model in section 3.1. We included a multivariate model that combines the hybrid model alongside common hydrometerological predictors, which we had earlier created but did not include. We've included discussion on the lack of significance for those predictors in section 3.2. The table describing the predictors used in the model is now on Table 2.
 
