@@ -10,6 +10,8 @@ Reviewer 1 has requested a more extensive and deeper comparison of this predicti
 
 Reviewer 1 asks an interesting question on why Chicago Park District does not look for pathogenic organisms, instead of just indicators. Unfortunately, the research team has not worked with Chicago Park District on this decision so we are unable to provide further insight.
 
+Reviewer 1 asks whether we attempted to make a model to predict the 5 "outlier" beaches, which mostly have long breakwaters. When building the model, we referenced prior literature that discussed the effects of such breakwaters on water quality. We then confirmed the relationship between breakwater length and frequent water quality exceedances. Accordingly, we ultimately chose to assign rapid testing to those beaches to realize practical benefits, which we've elaborated on in the discussion in section 3.2.
+
 All other comments and clarifications from Reviewer 1 have been incorporated.
 
 Reviewer 2 requested that goodness-of-fit tests be included in the analysis. Typically, goodness-of-fit in machine learning is done through out-of-sample testing (such as this paper) and does not traditionally use tests like Chi-Square. We have incorporated Matthews Correlation Coefficient (MCC) to provide some more general interpretation that is akin to goodness-of-fit (e.g., R-squared). MCC does not have a threshold for significance like Chi-Square, but it does have characteristics like R-squared so researchers have a better sense of fit. We hope this is valuable and meets the intent behind the request.
