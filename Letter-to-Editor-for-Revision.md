@@ -6,7 +6,7 @@ Reviewer 1 has asked to see alternative formulations of other models we tried. T
 
 Reviewer 1 has asked for additional citations in the discussion section on models used in other research. We have reorganized the section to callback some of the literature and review of Material and Methods to place it in context of our findings.
 
-Reviewer 1 has requested a more extensive a deeper comparison of this predictive modeling results to other research efforts across the globe. In our re-organization of the Discussion in section 3.2, we have clarified the distinction between prior-day nowcast models--which describes the modeling approach taken in other research--and the hybrid model. We have revised the discussion section to help clarify this point since it was unclear in the initial submission. There is also a deeper discussion on the predictors in section 2.5.
+Reviewer 1 has requested a more extensive and deeper comparison of this predictive modeling results to other research efforts across the globe. In our re-organization of the Discussion in section 3.2, we have clarified the distinction between prior-day nowcast models--which describes the modeling approach taken in other research--and the hybrid model. We have revised the discussion section to help clarify this point since it was unclear in the initial submission. There is also a deeper discussion on the predictors in section 2.5.
 
 Reviewer 1 asks an interesting question on why Chicago Park District does not look for pathogenic organisms, instead of just indicators. Unfortunately, the research team has not worked with Chicago Park District on this decision so we are unable to provide further insight.
 
