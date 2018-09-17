@@ -18,7 +18,7 @@ Reviewer 2 requested that goodness-of-fit tests be included in the analysis. Typ
 
 All other comments and clarifications from Reviewer 2 have been incorporated.
 
-We have included with our submission a version of the manuscript detailing how it differs from the original submission. Our paper is generated from code and the version history was tracked and managed using code versioning software, rather than word processing software. Therefore, we must use a software tool in order to show changes, and both code and text changes are displayed together in our submitted file.
+We have included with our submission a version of the manuscript detailing how it differs from the original submission. Our paper is generated from code and the version history was tracked and managed using code versioning software, rather than word processing software. Therefore, we used a software tool in order to show changes.
 
 We look forward to future correspondence.
 
